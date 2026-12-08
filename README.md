@@ -2,6 +2,10 @@
 
 A responsive React dashboard that helps job seekers organize applications, monitor recruitment progress, and keep track of follow-ups in one place.
 
+## 📸 Dashboard Preview
+
+![JobTrack Dashboard](dashboard.png)
+
 ## Overview
 
 JobTrack is a personal job-search management app built with React and Vite. It provides a central place to record applications, update their status, review progress, and keep important follow-up dates visible.
