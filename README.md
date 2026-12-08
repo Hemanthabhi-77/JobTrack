@@ -84,7 +84,7 @@ JobTrack currently stores application data in the browser's Local Storage on the
 
 ## Author
 
-**Hemanth Abhi**
+**Hemanth A M**
 
 - GitHub: [@Hemanthabhi-77](https://github.com/Hemanthabhi-77)
 
